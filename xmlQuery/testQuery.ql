@@ -1,0 +1,10 @@
+/root#/course#/sl.#
+/root#/course#/cre.*#
+/r.ot#/course#/ti.le#
+/ro.t#/c.*#/place#/r.*#
+/roo.#/course#/sl.#
+/.oot#/c.*#/place#/r.*#
+/root#/c.urse#/cre.*#
+/root#/co.rse#/cr.#
+/root#/cou.se#/sect#
+/root#/course#/prefi.*#

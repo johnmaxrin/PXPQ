@@ -1,0 +1,3 @@
+T#/O_ORDERKEY#
+T#/O_CUSTKEY#
+

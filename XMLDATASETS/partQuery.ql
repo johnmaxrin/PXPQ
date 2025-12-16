@@ -1,0 +1,2 @@
+T#/P_PARTKEY#
+T#/P_NAME#
